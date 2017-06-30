@@ -70,7 +70,7 @@ This will provide some initial training data for this walk through. Note this pr
 
 To actually push this data to the oracles we need to launch two new NextML experiments and create two new HITs. The HITs will expose the experiments to the crowd and invite them to participate. To launch the experiments,
 
-1. Go to [Initialize Experiment](http://localhost:8000/initExp/)
+1. Go to [Initialize Experiment](http://localhost:8000/assistant/init/) (http://localhost:8000/assistant/init/)
 1. To start the Website Relevance oracle, select the website relevance experiment configuration file at `./Web Firm Scraping/local/websiterelevance/websiterelevance.yaml`
 1. For the "target data" select `./Web Firm Scraping/database.output.website-relevance.zip`
 1. Press the `Launch Experiment` button
