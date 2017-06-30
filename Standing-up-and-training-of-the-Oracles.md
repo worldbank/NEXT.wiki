@@ -66,6 +66,8 @@ tail -f product.sink.json.intermediate
 
 This will provide some initial training data for this walk through. Note this process takes about 20 minutes to download 49 businesses. The system assumes only 300 businesses per month will be used so this is a slow but acceptable speed by which to extract features from business websites. Note: This process can be multi threaded for some speedup.
 
+**Start the Oracles (NextML Experiments)**
+
 To actually push this data to the oracles we need to launch two new NextML experiments and create two new HITs. The HITs will expose the experiments to the crowd and invite them to participate. To launch the experiments,
 
 1. Go to [Initialize Experiment](http://localhost:8000/initExp/)
@@ -76,3 +78,4 @@ To actually push this data to the oracles we need to launch two new NextML exper
 
 Repeat the above process for the Product Classification oracle, but use `./Web Firm Scraping/local/productclassification/productclassification.yaml` and `./Web Firm Scraping/database.output.product.zip`. Save the `Query` page link as well.
 
+**Expose the Oracles as MTurk HITs**
