@@ -62,6 +62,17 @@ and in another window, type
 ```
 tail -f product.sink.json.intermediate
 ```
-(assuming the `.intermediate` files have been created yet). You will see various features being dumped to disk and this is a way to monitor progress.
+(assuming the `.intermediate` files have been created yet). You will see various features being dumped to disk and this is a way to monitor progress. When the this Data Staging: Source process is finished you will see two zip files, `database.output.products.zip` and `database.output.website-relevance.zip`.
 
-This will provide some initial training data for this walk through. Note this process takes about 20 minutes to download 49 businesses. The system assumes only 300 businesses per month will be used so this is a slow but acceptable speed by which to extract features from business websites.
+This will provide some initial training data for this walk through. Note this process takes about 20 minutes to download 49 businesses. The system assumes only 300 businesses per month will be used so this is a slow but acceptable speed by which to extract features from business websites. Note: This process can be multi threaded for some speedup.
+
+To actually push this data to the oracles we need to launch two new NextML experiments and create two new HITs. The HITs will expose the experiments to the crowd and invite them to participate. To launch the experiments,
+
+1. Go to [Initialize Experiment](http://localhost:8000/initExp/)
+1. To start the Website Relevance oracle, select the website relevance experiment configuration file at `./Web Firm Scraping/local/websiterelevance/websiterelevance.yaml`
+1. For the "target data" select `./Web Firm Scraping/database.output.website-relevance.zip`
+1. Press the `Launch Experiment` button
+1. The experiment will successfully launch and indicate a `Query` page and a `Dashboard` page. Right click the `Query` page and save the link. We will need it to for MTurk.
+
+Repeat the above process for the Product Classification oracle, but use `./Web Firm Scraping/local/productclassification/productclassification.yaml` and `./Web Firm Scraping/database.output.product.zip`. Save the `Query` page link as well.
+
