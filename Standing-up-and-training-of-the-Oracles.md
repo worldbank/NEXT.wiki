@@ -123,7 +123,7 @@ As new data become available create another NextML experiment using the steps ab
 _Evaluating Hold Out Accuracy_
 
 To get a sense of how accurate the oracle is:
-1. Go to the _latest_ experiment `Dashboard`
+1. Go to the _latest_ experiment `Dashboard`, accessible from the NextML Experiments list.
 1. Scroll to the bottom of the Dashboard
 1. Note the "Held Out Accuracy" Chart, which displays the accuracy per hold out example.
 
