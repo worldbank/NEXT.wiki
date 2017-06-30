@@ -36,3 +36,7 @@ Once done building the various Docker images, open a browser to `http://localhos
 **Exposing port 8000**
 
 So that the crowd can interface with the system you will need to expose port 8000. Follow these [instructions but use port 8000](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/authorizing-access-to-an-instance.html).
+
+## Training the Oracles
+
+With the NextML system up and running we must do two things: a) provide some initial data from which to learn from via an NextML _experiment_ and also b) expose the experiment as an MTurk _survey link_ type HIT.
