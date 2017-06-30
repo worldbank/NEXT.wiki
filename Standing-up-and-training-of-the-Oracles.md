@@ -33,6 +33,6 @@ If this is the first run of NextML it will begin to build many different compone
 
 Once done building the various Docker images, open a browser to `http://localhost:8000/home/`. If everything is working as expected you will see a banner stating _Welcome to NEXT!_ and under _Application Documentation_ you will see _ProductClassification_ and _WebsiteRelevanceClassification_, which are custom made NextML applications.
 
-**Exposing port 8000*
+**Exposing port 8000**
 
 So that the crowd can interface with the system you will need to expose port 8000. Follow these [instructions but use port 8000](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/authorizing-access-to-an-instance.html).
