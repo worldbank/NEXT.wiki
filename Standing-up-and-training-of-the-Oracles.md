@@ -95,8 +95,9 @@ _Describe Your HIT_
 1. `Keywords`: Survey, evaluation, grading
 
 _Setting up your HIT_
-1. Average U.S. minimum wage comes out to be about 0.18 cents a minute but the average price per HIT is around 0.10 cents. Put whatever payment you feel is best.
+1. Average U.S. minimum wage comes out to be about 0.18 cents a minute but the average price per HIT is around 0.10 cents. Put whatever payment you feel is best. Assume they will be labelling items for 5 minutes of time.
 1. `Number of assignments per HIT`: 2, with 2 workers per HIT we can do quality control
+1. `Time allotted per Assignment`: 5 minutes
 1. Leave the remaining defaults as is.
 
 _Worker Requirements_
@@ -105,4 +106,4 @@ _Worker Requirements_
 
 _Design Layout_
 1. Enter in your HIT description and message (highlight the basic purpose and clearly explain you are asking if the business created the given website or not)
-1. **Important**: Change the `Survey Link` to point to `http://``Website Query Link`
+1. **Important**: Change the `Survey Link` to point to `http://Website Query Link`
