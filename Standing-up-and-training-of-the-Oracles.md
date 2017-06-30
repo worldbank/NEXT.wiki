@@ -115,4 +115,9 @@ _Publishing the Project_
 1. Your HIT and the Oracle are now exposed to Amazon MTurk and people can start training the orcale.
 
 Repeat the above the product classification oracle as well.
-Note: these instructions are in flux due to experimentation with good values and possible cheating.
+
+_Notes_
+
+* Since we are restricting each HIT (the survey link) to 2 unique MTurkers at most, a single person should not be able to train the oracle more than once; at most two people train the oracle.
+* New data requires a new experiment and and a new query link. This can be exposed to MTurk as above but use the new query link instead of the old link.
+* These instructions are in flux due to experimentation with good values, detecting cheating, etc.
