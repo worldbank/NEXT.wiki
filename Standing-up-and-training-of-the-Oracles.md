@@ -79,3 +79,25 @@ To actually push this data to the oracles we need to launch two new NextML exper
 Repeat the above process for the Product Classification oracle, but use `./Web Firm Scraping/local/productclassification/productclassification.yaml` and `./Web Firm Scraping/database.output.product.zip`. Save the `Query` page link as well.
 
 **Expose the Oracles as MTurk HITs**
+
+Using Amazon MTurk we will invite the crowd to start training the oracles, given the query link for each experiment. As a note, the vowpal wabbit instances always run in the background and receive multiple queries from multiple NextML experiments. When a NextML experiment is over (it'll raise a "Experiment Over" exception) the vowpal wabbit instances will still be active and available for both training and querying.
+
+To create the _Website Relevance_ HIT,
+
+1. Log into your MTurk requester account at `https://requester.mturk.com` 
+1. Go to `https://requester.mturk.com/create/projects/new`
+1. Select the `Survey Link` Project and click `Create Project`
+1. For Project Name enter `MTurk access to Website Relevance Query Page`
+1. Enter the following, for `Title`: Answer a short yes/no survey on website links and their businesses
+
+_Describe Your HIT_
+1. For `Description`: This is a short yes/no survey where a business name is shown along with a website link that may not (or may) created by the business. We are attempting to learn by analyzing the websites what makes a website directly created by a given business. For example, the website "www.wendys.com" is not a directly relevant website for "McDonald's" because it is not a website by McDonald's.
+1. `Keywords`: Survey, evaluation, grading
+
+_Setting up your HIT_
+1. Average U.S. minimum wage comes out to be about 0.18 cents a minute but the average price per HIT is around 0.10 cents. Put whatever payment you feel is best.
+1. `Number of assignments per HIT`: 2, with 2 workers per HIT we can do quality control
+1. Leave the remaining defaults as is.
+
+_Worker Requirements_
+1. Leave the defaults as is.
