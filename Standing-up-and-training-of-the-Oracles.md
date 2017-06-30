@@ -106,7 +106,7 @@ _Worker Requirements_
 
 _Design Layout_
 1. Enter in your HIT description and message (highlight the basic purpose and clearly explain you are asking if the business created the given website or not)
-1. **Important**: Change the `Survey Link` to point to `http://Website Query Link`
+1. **Important**: Change the `Survey Link` to point to `http://<Website Query Link>`
 1. Click Finish to complete this project.
 
 _Publishing the Project_
@@ -126,6 +126,10 @@ To get a sense of how accurate the oracle is:
 1. Go to the _latest_ experiment `Dashboard`, accessible from the NextML Experiments list.
 1. Scroll to the bottom of the Dashboard
 1. Note the "Held Out Accuracy" Chart, which displays the accuracy per hold out example.
+
+[Example Product Classification Oracle Dashboard](https://github.com/worldbank/Firms-Web-Scraping/blob/master/utils/examples/example_product_oracle.png)
+
+[Example Website Relevance Oracle Dashboard](https://github.com/worldbank/Firms-Web-Scraping/blob/master/utils/examples/example_relevance_oracle.png)
 
 _Conclusion_
 
