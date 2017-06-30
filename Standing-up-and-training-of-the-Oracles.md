@@ -71,12 +71,12 @@ This will provide some initial training data for this walk through. Note this pr
 To actually push this data to the oracles we need to launch two new NextML experiments and create two new HITs. The HITs will expose the experiments to the crowd and invite them to participate. To launch the experiments,
 
 1. Go to [Initialize Experiment](http://localhost:8000/assistant/init/) (http://localhost:8000/assistant/init/)
-1. To start the Website Relevance oracle, select the website relevance experiment configuration file at `./Web Firm Scraping/local/websiterelevance/websiterelevance.yaml`
+1. To start the Website Relevance oracle, select the website relevance experiment configuration file at `./Web Firm Scraping/oracles/websiterelevance/websiterelevance.yaml`
 1. For the "target data" select `./Web Firm Scraping/database.output.website-relevance.zip`
 1. Press the `Launch Experiment` button
 1. The experiment will successfully launch and indicate a `Query` page and a `Dashboard` page. Right click the `Query` page and save the link. We will need it to for MTurk. We'll refer to this as `Website Query Linke`
 
-Repeat the above process for the Product Classification oracle, but use `./Web Firm Scraping/local/productclassification/productclassification.yaml` and `./Web Firm Scraping/database.output.product.zip`. Save the `Query` page link as well. We'll refer to this as `Product Query Link`
+Repeat the above process for the Product Classification oracle, but use `./Web Firm Scraping/oracles/productclassification/productclassification.yaml` and `./Web Firm Scraping/database.output.product.zip`. Save the `Query` page link as well. We'll refer to this as `Product Query Link`
 
 **Expose the Oracles as MTurk HITs**
 
