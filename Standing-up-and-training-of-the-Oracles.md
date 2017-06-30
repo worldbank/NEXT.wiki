@@ -118,7 +118,7 @@ Repeat the above the product classification oracle as well.
 
 _New Data_
 
-As new data become available create another NextML experiment using the steps above also expose it to MTurk using the steps above. This will allow the oracles to continue to learn from new data as well evaluate the system accuracy on hold out data indirectly created by MTurk usage.
+As new data become available create another NextML experiment using the steps above. Also expose the experiment to MTurk using the steps above. This will allow the oracles to continue learning from new data as well evaluate the system accuracy on held out data indirectly created by MTurk usage. Active learning is used to select only the most informative examples for MTurkers to grade and every Nth MTurk label is held out and used to evaluate the learner against unseen data.
 
 _Evaluating Hold Out Accuracy_
 
