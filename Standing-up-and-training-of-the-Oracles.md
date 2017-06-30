@@ -74,9 +74,9 @@ To actually push this data to the oracles we need to launch two new NextML exper
 1. To start the Website Relevance oracle, select the website relevance experiment configuration file at `./Web Firm Scraping/local/websiterelevance/websiterelevance.yaml`
 1. For the "target data" select `./Web Firm Scraping/database.output.website-relevance.zip`
 1. Press the `Launch Experiment` button
-1. The experiment will successfully launch and indicate a `Query` page and a `Dashboard` page. Right click the `Query` page and save the link. We will need it to for MTurk.
+1. The experiment will successfully launch and indicate a `Query` page and a `Dashboard` page. Right click the `Query` page and save the link. We will need it to for MTurk. We'll refer to this as `Website Query Linke`
 
-Repeat the above process for the Product Classification oracle, but use `./Web Firm Scraping/local/productclassification/productclassification.yaml` and `./Web Firm Scraping/database.output.product.zip`. Save the `Query` page link as well.
+Repeat the above process for the Product Classification oracle, but use `./Web Firm Scraping/local/productclassification/productclassification.yaml` and `./Web Firm Scraping/database.output.product.zip`. Save the `Query` page link as well. We'll refer to this as `Product Query Link`
 
 **Expose the Oracles as MTurk HITs**
 
@@ -101,3 +101,8 @@ _Setting up your HIT_
 
 _Worker Requirements_
 1. Leave the defaults as is.
+1. Press `Design Layout`
+
+_Design Layout_
+1. Enter in your HIT description and message (highlight the basic purpose and clearly explain you are asking if the business created the given website or not)
+1. **Important**: Change the `Survey Link` to point to `http://``Website Query Link`
