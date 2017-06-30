@@ -40,3 +40,18 @@ So that the crowd can interface with the system you will need to expose port 800
 ## Training the Oracles
 
 With the NextML system up and running we must do two things: a) provide some initial data from which to learn from via an NextML _experiment_ and also b) expose the experiment as an MTurk _survey link_ type HIT.
+
+**Provide Initial Data**
+
+To provide some initial data we will use the `example_input.csv` and the Firm Web Scraping system to generate initial features for training the oracles. With these features we will launch task specific experiments for the oracles to learn from and for MTurkers (or local users) to correct the learner upon.
+
+From the Firm Web Scraping repository, type the following,
+```
+source ../firms/bin/activate # active the Firm Web Scraping python virtual environment 
+ipython # get an easy to use python console
+from Database import Stage1
+mystage = Stage1()
+Stage1.run()
+```
+
+This will provide some initial training data for this walk through. Note this process takes about 20 minutes to download 39 businesses. The system assumes only 300 businesses per month will be used so this is a slow but acceptable speed by which to extract features from business websites.
