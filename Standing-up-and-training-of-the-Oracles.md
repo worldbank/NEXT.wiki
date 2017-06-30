@@ -54,4 +54,10 @@ mystage = Stage1()
 Stage1.run()
 ```
 
+In another terminal window, navigate to the Firm Web Scraping repository and type
+```
+tail -f product.sink.json.intermediate
+```
+if that `.intermediate` file exists. You will see various features being dumped to disk and this is a way to monitor progress.
+
 This will provide some initial training data for this walk through. Note this process takes about 20 minutes to download 39 businesses. The system assumes only 300 businesses per month will be used so this is a slow but acceptable speed by which to extract features from business websites.
