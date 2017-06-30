@@ -116,8 +116,24 @@ _Publishing the Project_
 
 Repeat the above the product classification oracle as well.
 
+_New Data_
+
+As new data become available create another NextML experiment using the steps above also expose it to MTurk using the steps above. This will allow the oracles to continue to learn from new data as well evaluate the system accuracy on hold out data indirectly created by MTurk usage.
+
+_Evaluating Hold Out Accuracy_
+
+To get a sense of how accurate the oracle is:
+1. Go to the _latest_ experiment `Dashboard`
+1. Scroll to the bottom of the Dashboard
+1. Note the "Held Out Accuracy" Chart, which displays the accuracy per hold out example.
+
+_Conclusion_
+
+With the above in place you have now stood up the oracles and they undergo a) training per NextML experiment and b) accuracy evaluation.
+
+
 _Notes_
 
 * Since we are restricting each HIT (the survey link) to 2 unique MTurkers at most, a single person should not be able to train the oracle more than once; at most two people train the oracle.
-* New data requires a new experiment and and a new query link. This can be exposed to MTurk as above but use the new query link instead of the old link.
+* New data requires a new experiment and a new query link. This can be exposed to MTurk as above but use the new query link instead of the old link.
 * These instructions are in flux due to experimentation with good values, detecting cheating, etc.
