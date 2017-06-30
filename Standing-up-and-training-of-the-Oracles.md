@@ -12,6 +12,23 @@ Specifically, the NextML library was heavily modified to include Vowpal Wabbit a
 
 ## Standing up the Oracles
 
+**Background**
+
 Although NextML is capable of launching in cluster mode into AWS it was simpler to just launch in local mode on an instance. Launching remotely into AWS has been scripted as a utility script, for the interested, [here](https://github.com/worldbank/Firms-Web-Scraping/blob/master/utils/nextml/create.nextml.m3.large.sh). Note this will require valid AWS keys.
 
 As mentioned previously, the oracles (there are two) are implemented as instances of vowpal wabbit. The NextML `docker-compose` .yaml file that launches the system has been modified to include a [vowpal wabbit](https://github.com/worldbank/NEXT/tree/master/next/vowpal_wabbit_image) image as well as launch [two instances of it](https://github.com/worldbank/NEXT/blob/master/local/docker-compose.yml.pre#L129-L147).
+
+**Build the Docker Images**
+
+After logging into the Xfce4 desktop, create a new terminal window and `cd` to the `NEXT` directory. Run the following commands,
+
+```
+cd local
+./docker_up.sh # this will stand up the NextML system
+```
+
+If this is the first run of NextML it will begin to build many different components, like MongoDB, Redis and Vowpal Wabbit, all of which are required and take a while to build. It may take up to an hour or more but this procedure only needs to be done once.
+
+**Verify the Frontend is Running**
+
+Once done building the various Docker images, open a browser to `http://localhost:8000/home/`. If everything is working as expected you will see a banner stating _Welcome to NEXT!_ and under _Application Documentation_ you will see _ProductClassification_ and _WebsiteRelevanceClassification_, which are custom made NextML applications.
