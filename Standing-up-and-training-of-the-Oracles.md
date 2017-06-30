@@ -80,7 +80,7 @@ Repeat the above process for the Product Classification oracle, but use `./Web F
 
 **Expose the Oracles as MTurk HITs**
 
-Using Amazon MTurk we will invite the crowd to start training the oracles, given the query link for each experiment. As a note, the vowpal wabbit instances always run in the background and receive multiple queries from multiple NextML experiments. When a NextML experiment is over (it'll raise a "Experiment Over" exception) the vowpal wabbit instances will still be active and available for both training and querying.
+Using Amazon MTurk we will invite the crowd to start training the oracles, given the query link for each experiment. As a note, the vowpal wabbit instances always run in the background and receive multiple queries from multiple NextML experiments. When a NextML experiment is over (it'll raise a "Experiment Over" exception) the vowpal wabbit instances will still be active and available for both training and querying. You can find Amazon's [help on creating HITs here](http://docs.aws.amazon.com/AWSMechTurk/latest/RequesterUI/Welcome.html).
 
 To create the _Website Relevance_ HIT,
 
@@ -107,3 +107,12 @@ _Worker Requirements_
 _Design Layout_
 1. Enter in your HIT description and message (highlight the basic purpose and clearly explain you are asking if the business created the given website or not)
 1. **Important**: Change the `Survey Link` to point to `http://Website Query Link`
+1. Click Finish to complete this project.
+
+_Publishing the Project_
+1. Under *Create*, click on `New Batch with an Existing Project`. A `Batch` is a collection of work that published to MTurk
+1. For `Website Relevance`, Click `Publish Batch`, `Next` and then `Publish`
+1. Your HIT and the Oracle are now exposed to Amazon MTurk and people can start training the orcale.
+
+Repeat the above the product classification oracle as well.
+Note: these instructions are in flux due to experimentation with good values and possible cheating.
