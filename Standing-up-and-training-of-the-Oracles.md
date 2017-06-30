@@ -129,7 +129,7 @@ To get a sense of how accurate the oracle is:
 
 [Example Product Classification Oracle Dashboard](https://github.com/worldbank/Firms-Web-Scraping/blob/master/utils/examples/example_product_oracle.png)
 
-[Example Website Relevance Oracle Dashboard](https://github.com/worldbank/Firms-Web-Scraping/blob/master/utils/examples/example_relevance_oracle.png)
+[Example Website Relevance Oracle Dashboard](https://github.com/worldbank/Firms-Web-Scraping/blob/master/utils/examples/example_relevance_oracle.png) (Note: the _default_ vowpal wabbit parametrs aren't helping the oracle here :) )
 
 _Conclusion_
 
