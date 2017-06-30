@@ -4,10 +4,14 @@ NextML is a web scale system for carrying out reproducible active learning exper
 
 Advantages of using NextML include: web scalability, a well thought out (although pretty complex) structure for applications, algorithms and experimentation, out of the box visualizations of system and learner performance and a `jinja` templated query pages. NextML runs on python 2 although they porting to python 3. It uses Docker to interconnect a variety of architectural pieces (MongDB, Redis, etc.)
 
-## Standing up and training of the Oracles
+## What are Oracles
 
 The Oracles are a pair of task specific machine learners that are expected to run continuously, dynamically accepting correction and learning from it. (For the prototype it was simpler to implement as daemons running forever than to maintain and care for training state). Vowpal Wabbit, is a fast out of core system that implements online learning and a variety of algorithms, including Active Learning.
 
 Specifically, the NextML library was heavily modified to include Vowpal Wabbit as well as two new applications: _Website Relevance_ and _Product Classification_. NextML stands up an forever running experiment that can be linked to by Amazon MTurk and/or locally that trains task specific instances of Vowpal Wabbit. As this is occurring the Vowpal Wabbit instances are also used as an oracle to answer questions about relevant websites and potential products.
 
-How to stand up the oracles is documented in the private NextML fork here.
+## Standing up the Oracles
+
+Although NextML is capable of launching in cluster mode into AWS it was simpler to just launch in local mode on an instance. Launching remotely into AWS has been scripted as a utility script, for the interested, [here](https://github.com/worldbank/Firms-Web-Scraping/blob/master/utils/nextml/create.nextml.m3.large.sh). Note this will require valid AWS keys.
+
+As mentioned previously, the oracles (there are two) are implemented as instances of vowpal wabbit. The NextML `docker-compose` .yaml file that launches the system has been modified to include a [vowpal wabbit](https://github.com/worldbank/NEXT/tree/master/next/vowpal_wabbit_image) image as well as launch [two instances of it](https://github.com/worldbank/NEXT/tree/master/next/vowpal_wabbit_image).
