@@ -24,7 +24,7 @@ After logging into the Xfce4 desktop, create a new terminal window and `cd` to t
 
 ```
 cd local
-./docker_up.sh # this will stand up the NextML system
+sudo ./docker_up.sh # this will stand up the NextML system, and sudo allows access to docker deamons
 ```
 
 If this is the first run of NextML it will begin to build many different components, like MongoDB, Redis and Vowpal Wabbit, all of which are required and take a while to build. It may take up to an hour or more but this procedure only needs to be done once.
