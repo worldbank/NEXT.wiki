@@ -1,6 +1,5 @@
 ## What is NextML
-
-NextML is a web scale system for carrying out reproducible active learning experiments. It was created at the University of Madison-Wisconsin by [several contributors](https://github.com/nextml/NEXT/blob/master/CONTRIBUTORS.md). It has been successfully used by the NY Times for selecting humorous captions for cartons under a active learning tournament strategy and for many other commercial and academic users.
+ is a web scale system for carrying out reproducible active learning experiments. It was created at the University of Madison-Wisconsin by [several contributors](https://github.com/nextml/NEXT/blob/master/CONTRIBUTORS.md). It has been successfully used by the NY Times for selecting humorous captions for cartons under a active learning tournament strategy and for many other commercial and academic users.
 
 Advantages of using NextML include: web scalability, a well thought out (although pretty complex) structure for applications, algorithms and experimentation, out of the box visualizations of system and learner performance and a `jinja` templated query pages. NextML runs on python 2 although they porting to python 3. It uses Docker to interconnect a variety of architectural pieces (MongDB, Redis, etc.)
 
@@ -141,3 +140,4 @@ _Notes_
 * Since we are restricting each HIT (the survey link) to 2 unique MTurkers at most, a single person should not be able to train the oracle more than once; at most two people train the oracle.
 * New data requires a new experiment and a new query link. This can be exposed to MTurk as above but use the new query link instead of the old link.
 * These instructions are in flux due to experimentation with good values, detecting cheating, etc.
+* There is a known bug in NextML where its `Celery` gets hosed and won't see new requests or experiment submissions. When this happens, shut down NextML with `ctrl-c` and then type `docker rm local_rabbitmq_1  local_rabbitmqredis_1`. Newer versions of NextML might resolve this issue.
